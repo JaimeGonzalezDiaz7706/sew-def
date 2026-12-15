@@ -1,0 +1,208 @@
+/* ***************************************/
+/*           LaVuelta2026                */
+/*          Estilos layout               */
+/* ***************************************/
+/*    DATOS ESTUDIANTE                   */
+/* --------------------------------------*/
+/*  Nombre y Apellidos: Jaime González Díaz*/
+/*  Correo electrónico (uniovi): UO306054@uniovi.es*/
+/*  Grupo de laboratorio:   PL-8         */
+/* ***************************************/
+/*Especificidad: 011*/
+section[title="Datos"] {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+/*Especificidad: 012*/
+section[title="Datos"] h3 {
+    flex-basis: 100%;
+}
+
+/*Especificidad: 012*/
+section[title="Datos"] ul {
+    order: 2;
+    flex: 1;
+}
+
+/*Especificidad: 012*/
+section[title="Datos"] picture {
+    order: 1;
+    margin-right: 20px;
+}
+
+div:has(search) {
+    grid-area: herramientas;
+    display: flex;
+    flex-direction: row;
+    justify-self: end;
+    align-items: center;
+    gap: 1em;
+    margin: 0.5em 1em;
+}
+
+div:has(search) + nav[aria-label="migas"] {
+    grid-area: migas;
+}
+
+/*Especificidad: 002*/
+section:has(picture) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+/*Especificidad: 003*/
+section:has(picture) h3 {
+    flex-basis: 100%;
+}
+
+/*Especificidad: 003*/
+section:has(picture) picture {
+    order: 1;
+}
+
+/*Especificidad: 003*/
+section:has(picture) ul {
+    list-style: none;
+}
+
+/*Especificidad: 002*/
+section:has(video) {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+/*Especificidad: 003*/
+section:has(video) h3 {
+    flex-basis: 100%;
+}
+
+/*Especificidad: 003*/
+section:has(article + article) {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    justify-items: center;
+    align-items: center;
+    gap: 1em;
+}
+
+/*Especificidad: 004*/
+section:has(article + article) h3 {
+    grid-column: 1 / -1;
+}
+
+/*Especificidad: 003*/
+main > section > div {
+    height: 30em;
+}
+
+/*Especificidad: 001*/
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    grid-template-areas:
+        "cabecera"
+        "herramientas"
+        "migas"
+        "contenido"
+        "pie";
+    grid-template-rows: auto auto auto 1fr auto;
+}
+
+/*Especificidad: 001*/
+header {
+    grid-area: cabecera;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+/*Especificidad: 002*/
+header > button {
+    display: none;
+}
+
+/*Especificidad: 001*/
+search {
+    border: 2px solid var(--color-principal);
+    padding: 0.3em 0.6em;
+}
+
+/*Especificidad: 001*/
+main {
+    grid-area: contenido;
+}
+
+/*Especificidad: 001*/
+footer {
+    grid-area: pie;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 15px 0;
+}
+
+@media screen and (max-width: 1024px) {
+    /*Especificidad: 013*/
+    div:has(search) + nav[aria-label="migas"] {
+        display: none;
+    }
+
+    /*Especificidad: 003*/
+    section:has(article + article) {
+        grid-template-columns: repeat(2, 1fr);/*ADVERTENCIA: redefinición de la propiedad con valor original repeat(4, 1fr) */
+    }
+
+    /*Especificidad: 002*/
+    header, div:has(search) {
+        flex-direction: column;/*ADVERTENCIA: redefinición de la propiedad con valor original row */
+    }
+
+    /*Especificidad: 002*/
+    header > button {
+        display: block;/*ADVERTENCIA: redefinición de la propiedad con valor original none */
+        margin-bottom: 0.5em;
+    }
+
+    /*Especificidad: 002*/
+    header nav {
+        display: none;
+        width: 100%;
+    }
+
+    /*Especificidad: 011*/
+    nav.abierto {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1em;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    /*Especificidad: 003*/
+    section:has(article + article) {
+        grid-template-columns: 1fr;/*ADVERTENCIA: redefinición de la propiedad con valor original repeat(2, 1fr) */
+    }
+
+    /*Especificidad: 003*/
+    article h2 + img {
+        width: 100%;
+        height: auto;
+    }
+
+    /*Especificidad: 003*/
+    main > section > div {
+        width: 100%;
+        height: 20em;/*ADVERTENCIA: redefinición de la propiedad con valor original 30em */
+    }
+
+}

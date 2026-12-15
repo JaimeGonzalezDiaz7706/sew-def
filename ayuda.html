@@ -1,0 +1,172 @@
+<!DOCTYPE HTML>
+
+<html lang="es">
+<head>
+    <!-- Datos que describen el documento -->
+    <meta charset="UTF-8" />
+    <title>LaVuelta2026:Ayuda</title>
+
+    <meta name="author" content="Jaime González Díaz" />
+    <meta name="description" content="Documento ayuda del proyecto LaVuelta2026" />
+   
+    <meta name ="viewport" content ="width=device-width, initial-scale=1.0" />
+    <script src="js/menu.js" defer></script>
+    <script src="js/buscador.js" defer></script>
+    <!--Enlace a las hojas de estilo-->
+    <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
+    <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
+    <link rel="icon" href="multimedia/FaviconProyecto.ico"/>
+</head>
+
+<body>
+   <!-- contenido de ayuda.html  -->
+    <header>
+        <h1>
+            <a href="index.html">LaVuelta2026</a>
+        </h1>
+        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
+        <nav>
+            <a href="index.html" title="Página inicial de La Vuelta 2026">Inicio</a> 
+            <a href="ciclista.html" title ="Página del ciclista asignado de La Vuelta 2026">Ciclista</a> 
+            <a href="equipo.html" title="Página del equipo del ciclista asignado de La Vuelta 2026">Equipo</a>
+            <a href="etapa.html" title="Página de la etapa asignada de La Vuelta 2026">Etapa</a>
+            <a href="meteorologia.html" title="Página de información meteorológica de La Vuelta 2026">Meteorología</a> 
+            <a href="clasificaciones.php" title="Página de las clasificaciones de La Vuelta 2026">Clasificaciones</a> 
+            <a href="juegos.html" title ="Página de los juegos de La Vuelta 2026">Juegos</a> 
+            <a href="ayuda.html" aria-current="page" title ="Página de ayuda de La Vuelta 2026">Ayuda</a> 
+        </nav>
+    </header>
+        
+    <!-- Herramientas -->
+    <div>
+        <search aria-label="Buscador">
+            <label for="busqueda"><img src="multimedia/buscador.png" alt="icono lupa" width="16" height="16" /></label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
+        </search>
+        <a href="php/admin.php" title="Zona de administración de La Vuelta 2026"><img src="multimedia/admin.png" alt="icono admin" width="16" height="16" /> Admin</a>
+    </div>
+    <nav aria-label="migas">
+        <ol>
+            <li>
+                <a href="index.html">Inicio</a>
+            </li>
+            <li>
+                &gt;&gt;
+            </li>
+            <li>
+                Ayuda
+            </li>
+        </ol>
+    </nav>
+    <main>
+        <h2>
+            Ayuda
+        </h2>
+
+        <section>
+            <h3>
+            Inicio 
+            </h3>
+            <p>
+                Página de inicio del proyecto. Muestra un carrusel con cinco fotografías de La Vuelta obtenidas del
+                servicio web Flickr, que cambian automáticamente cada tres segundos. Debajo del carrusel hay una sección
+                de noticias sobre La Vuelta 2026 y el equipo Bahrain Victorious, obtenidas del servicio web TheNewsApi,
+                con el titular, la entradilla y un enlace a la fuente de cada noticia.
+            </p>
+        </section>
+        <section>
+            <h3>
+            Ciclista 
+            </h3>
+            <p>
+                Página que incluye los contenidos relacionados al ciclista seleccionado. Se pueden observar los datos
+                personales del ciclista (nombre completo, fecha de nacimiento, país de nacimiento, equipo y dorsal).
+                También se pueden ver sus estadísticas en la temporada de 2025 y los equipos en los que ha competido
+                a lo largo de su trayectoria.
+                Incluye también un video de la entrada del equipo Bahrain Victorious en la vuelta ciclista a España en
+                2026, junto a un audio describiendo la historia del equipo del ciclista.
+            </p>
+        </section>
+        <section>
+            <h3>
+            Equipo 
+            </h3>
+            <p>
+                Página que incluye los datos del equipo del ciclista seleccionado (nombre, código UCI, país, director,
+                categoría y enlace a su ficha oficial) y todos los miembros de su alineación. Se pueden observar
+                el nombre y los apellidos de cada ciclista, su dorsal, su fecha de nacimiento y su nacionalidad.
+                La alineación se carga desde un fichero JSON y se muestra ordenada por dorsal.
+            </p>
+        </section>
+        <section>
+            <h3>
+            Etapa 
+            </h3>
+            <p>
+                Página con la información de la etapa asignada (etapa 1, Mónaco a Mónaco). Al entrar hay que seleccionar
+                el archivo etapaEsquema.xml con el control de archivo; una vez leído, el control desaparece y se muestran
+                el título con el número, el recorrido y la fecha de la etapa, los datos generales (longitud, desnivel,
+                coordenadas de salida y meta, tiempo del ganador) con sus referencias, las clasificaciones de la etapa,
+                general y por equipos, el contenido multimedia, el gráfico de altimetría y un mapa dinámico con el
+                recorrido leído del archivo KML y un marcador en la salida.
+                El mapa pertenece al proveedor externo Leaflet y puede generar avisos de validación HTML y de
+                accesibilidad que no se pueden corregir.
+            </p>
+        </section>
+        <section>
+            <h3>
+            Meteorología 
+            </h3>
+            <p>
+                Página con la información de la ciudad de salida de la etapa (nombre, país, gentilicio, población y
+                coordenadas) y el tiempo actual en la zona de salida, obtenido del servicio web OpenWeatherMap: icono del
+                tiempo, temperatura, sensación térmica, humedad, presión atmosférica, velocidad y dirección del viento
+                y horas de salida y puesta del sol.
+            </p>
+        </section>
+       <section>
+            <h3>Clasificaciones</h3>
+            <p>
+                Página que muestra, a partir de la base de datos, las clasificaciones tras la etapa asignada:
+                clasificación de la etapa, clasificación general individual y clasificación general por equipos.
+            </p>
+        </section>
+        <section>
+            <h3>Admin</h3>
+            <p>
+                Zona privada, accesible desde el icono Admin de la parte superior de todas las páginas. Tras iniciar
+                sesión permite crear, inicializar y borrar la base de datos, cargar en ella los datos de etapas, equipos,
+                corredores y abandonos, y obtener las clasificaciones de las etapas hasta la asignada. Se puede cerrar la sesión desde la propia página.
+            </p>
+        </section>
+        <section>
+            <h3>
+            Juegos 
+            </h3>
+            <p>
+                Página que incluye un juego de 10 preguntas de diferentes tipos (elección múltiple, respuesta redactada...) 
+                acerca de la etapa seleccionada de La Vuelta 2026. Al enviar las respuestas se muestra, debajo del
+                formulario, el número de preguntas acertadas junto con la dureza asignada y la descripción escrita.
+            </p>
+        </section>
+        <section>
+            <h3>
+            Ayuda 
+            </h3>
+            <p>
+                Esta página sirve como centro de ayuda para problemas o dudas de la página. Todas las páginas incluyen
+                un buscador que resalta en amarillo las coincidencias del texto buscado, y en dispositivos móviles el
+                botón ☰ de la cabecera despliega y oculta el menú de navegación.
+            </p>
+        </section>
+    </main>
+
+
+    <footer>
+        <p>Jaime González Díaz</p>
+        <address>
+            <a href="mailto:UO306054@uniovi.es">UO306054@uniovi.es</a>
+        </address>
+    </footer>
+</body>
+</html>

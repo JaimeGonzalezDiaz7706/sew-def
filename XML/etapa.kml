@@ -1,0 +1,264 @@
+<?xml version='1.0' encoding='utf-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Planimetría de la Etapa</name>
+    <Style id="redPin">
+      <IconStyle>
+        <color>ff0000ff</color>
+        <scale>1.2</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/pushpin/wht-pushpin.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="greenPin">
+      <IconStyle>
+        <color>ff00ff00</color>
+        <scale>1.1</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/pushpin/wht-pushpin.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="bluePin">
+      <IconStyle>
+        <color>ffff0000</color>
+        <scale>1.1</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/pushpin/wht-pushpin.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="yellowPin">
+      <IconStyle>
+        <color>ff00ffff</color>
+        <scale>0.9</scale>
+        <Icon>
+          <href>http://maps.google.com/mapfiles/kml/pushpin/wht-pushpin.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Placemark>
+      <name>Salida: Mónaco - Place du Casino</name>
+      <description>Punto de inicio de la etapa</description>
+      <styleUrl>#redPin</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>7.427342,43.739711,42.59</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto intermedio - Route de la Piscine (Stade Nautique Rainier III)</name>
+      <styleUrl>#bluePin</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>7.4222,43.7345,2</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 1 - km 0.00</name>
+      <styleUrl>#yellowPin</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>7.427342,43.739711,42.59</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 2 - km 0.49</name>
+      <styleUrl>#yellowPin</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>7.428155,43.742872,53.42</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 3 - km 0.97</name>
+      <styleUrl>#yellowPin</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>7.430956,43.746681,53.15</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 4 - km 1.46</name>
+      <styleUrl>#yellowPin</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>7.429817,43.745743,55.03</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 5 - km 1.95</name>
+      <styleUrl>#yellowPin</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>7.427245,43.741857,55.53</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 6 - km 2.44</name>
+      <styleUrl>#yellowPin</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>7.429587,43.740232,20.57</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 7 - km 2.92</name>
+      <styleUrl>#yellowPin</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>7.431052,43.743961,6.65</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 8 - km 3.41</name>
+      <styleUrl>#yellowPin</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>7.434441,43.747513,9.34</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 9 - km 3.90</name>
+      <styleUrl>#yellowPin</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>7.431434,43.744308,6.51</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 10 - km 4.39</name>
+      <styleUrl>#yellowPin</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>7.430276,43.740022,14.92</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 11 - km 4.88</name>
+      <styleUrl>#yellowPin</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>7.426095,43.737366,8.71</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 12 - km 5.36</name>
+      <styleUrl>#yellowPin</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>7.421949,43.735301,3.53</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 13 - km 5.85</name>
+      <styleUrl>#yellowPin</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>7.424456,43.732392,17.86</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 14 - km 6.34</name>
+      <styleUrl>#yellowPin</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>7.418718,43.731163,18.42</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 15 - km 6.83</name>
+      <styleUrl>#yellowPin</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>7.419221,43.728688,2.11</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 16 - km 7.31</name>
+      <styleUrl>#yellowPin</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>7.420721,43.726652,6.67</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 17 - km 7.80</name>
+      <styleUrl>#yellowPin</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>7.415904,43.726448,7.80</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 18 - km 8.29</name>
+      <styleUrl>#yellowPin</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>7.416119,43.729340,7.63</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 19 - km 8.78</name>
+      <styleUrl>#yellowPin</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>7.420762,43.731808,38.42</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 20 - km 9.26</name>
+      <styleUrl>#yellowPin</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>7.421236,43.735314,5.61</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Meta: Mónaco - Rocher Palais</name>
+      <description>Punto final de la etapa</description>
+      <styleUrl>#redPin</styleUrl>
+      <Point>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>7.421236,43.735314,5.61</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Recorrido de la Etapa</name>
+      <Style>
+        <LineStyle>
+          <color>ff0000ff</color>
+          <width>5</width>
+        </LineStyle>
+      </Style>
+      <LineString>
+        <tessellate>1</tessellate>
+        <altitudeMode>clampToGround</altitudeMode>
+        <coordinates>7.427342,43.739711,42.59
+7.427342,43.739711,42.59
+7.428155,43.742872,53.42
+7.430956,43.746681,53.15
+7.429817,43.745743,55.03
+7.427245,43.741857,55.53
+7.429587,43.740232,20.57
+7.431052,43.743961,6.65
+7.434441,43.747513,9.34
+7.431434,43.744308,6.51
+7.430276,43.740022,14.92
+7.426095,43.737366,8.71
+7.421949,43.735301,3.53
+7.4222,43.7345,2
+7.424456,43.732392,17.86
+7.418718,43.731163,18.42
+7.419221,43.728688,2.11
+7.420721,43.726652,6.67
+7.415904,43.726448,7.80
+7.416119,43.729340,7.63
+7.420762,43.731808,38.42
+7.421236,43.735314,5.61
+7.421236,43.735314,5.61</coordinates>
+      </LineString>
+    </Placemark>
+  </Document>
+</kml>

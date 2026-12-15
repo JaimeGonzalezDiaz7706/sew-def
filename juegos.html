@@ -1,0 +1,215 @@
+<!DOCTYPE HTML>
+
+<html lang="es">
+<head>
+    <!-- Datos que describen el documento -->
+    <meta charset="UTF-8" />
+    <title>LaVuelta2026: Juegos</title>
+
+    <meta name="author" content="Jaime González Díaz" />
+    <meta name="description" content="Documento juegos del proyecto LaVuelta2026" />
+   
+    <meta name ="viewport" content ="width=device-width, initial-scale=1.0" />
+
+    <!--Enlace a las hojas de estilo-->
+    <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
+    <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
+    <link rel="icon" href="multimedia/FaviconProyecto.ico"/>
+    <script src="js/menu.js" defer></script>
+    <script src="js/buscador.js" defer></script>
+    <script src="js/formulario.js" defer></script>
+</head>
+
+<body>
+   <!-- contenido de juegos.html  -->
+    <header>
+        <h1>
+            <a href="index.html">LaVuelta2026</a>
+        </h1>
+        <nav>
+           <a href="index.html" title="Página inicial de La Vuelta 2026">Inicio</a> 
+            <a href="ciclista.html" title ="Página del ciclista asignado de La Vuelta 2026">Ciclista</a> 
+            <a href="equipo.html" title="Página del equipo del ciclista asignado de La Vuelta 2026">Equipo</a>
+            <a href="etapa.html" title="Página de la etapa asignada de La Vuelta 2026">Etapa</a>
+            <a href="meteorologia.html" title="Página de información meteorológica de La Vuelta 2026">Meteorología</a> 
+            <a href="clasificaciones.php" title="Página de las clasificaciones de La Vuelta 2026">Clasificaciones</a> 
+            <a href="juegos.html" aria-current="page" title ="Página de los juegos de La Vuelta 2026">Juegos</a> 
+            <a href="ayuda.html" title ="Página de ayuda de La Vuelta 2026">Ayuda</a> 
+        </nav>
+    </header>
+    <!-- Herramientas -->
+    <div>
+        <search aria-label="Buscador">
+            <label for="busqueda"><img src="multimedia/buscador.png" alt="icono lupa" width="16" height="16" /></label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
+        </search>
+        <a href="php/admin.php" title="Zona de administración de La Vuelta 2026"><img src="multimedia/admin.png" alt="icono admin" width="16" height="16" /> Admin</a>
+    </div>
+    <nav aria-label="migas">
+        <ol>
+            <li>
+                <a href="index.html">Inicio</a>
+            </li>
+            <li>
+                &gt;&gt;
+            </li>
+            <li>
+                Juegos
+            </li>
+        </ol>
+    </nav>
+    <main>
+        <h2>
+            Juegos
+        </h2>
+
+        <h3>
+            ¿Conoces la etapa?
+        </h3>
+        
+        <p>El juego consistirá en 10 preguntas acerca de la etapa asignada de La Vuelta 2026</p>
+        
+        <form>
+            <fieldset>
+                <legend>Cuestionario sobre la etapa</legend>
+                <p>
+                    <label for="numero-etapa">¿Qué número de etapa es la asignada?</label>     
+                    <input type="number" id="numero-etapa" name="numero-etapa" min="1" max="21" data-respuesta="1" required>
+                </p>
+
+                <p>
+                    <label for="fecha-etapa">¿Qué día se realizó la etapa?</label>
+                    <input type="date" id="fecha-etapa" name="fecha-etapa" min="2026-08-22" max="2026-09-13" data-respuesta="2026-08-22" required>
+                    <!--Puse de límites de fechas los días de inicio y de fin de La Vuelta-->
+                </p>
+
+                <p>
+                    <label for="lugar-salida">¿Cuál es el lugar de salida de la etapa?</label>
+                    <select id="lugar-salida" name="lugar-salida" data-respuesta="monaco" required>
+                        <option value="">Seleccione una opción</option>
+                        <option value="monaco">Mónaco</option>
+                        <option value="gruissan">Gruissan</option>
+                        <option value="andorra-la-vella">Andorra (Andorra la Vella)</option>
+                        <option value="falset">Falset</option>
+                        <option value="alcossebre">Alcossebre</option>
+                        <option value="vall-d-alba">Vall d'Alba</option>
+                        <option value="pucol">Puçol</option>
+                        <option value="villajoyosa">Villajoyosa</option>
+                        <option value="alcaraz">Alcaraz</option>
+                        <option value="cartagena">Cartagena</option>
+                        <option value="vera">Vera</option>
+                        <option value="almunecar">Almuñécar</option>
+                        <option value="jaen">Jaén</option>
+                        <option value="palma-del-rio">Palma del Río</option>
+                        <option value="cortegana">Cortegana</option>
+                        <option value="dos-hermanas">Dos Hermanas</option>
+                        <option value="el-puerto-de-santa-maria">El Puerto de Santa María</option>
+                        <option value="velez-malaga">Vélez-Málaga</option>
+                        <option value="la-calahorra">La Calahorra</option>
+                        <option value="granada">Granada</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="lugar-llegada">¿Cuál es el lugar de llegada de la etapa?</label>
+                    <select id="lugar-llegada" name="lugar-llegada" data-respuesta="monaco" required>
+                        <option value="">Seleccione una opción</option>
+                        <option value="monaco">Mónaco</option>
+                        <option value="gruissan">Gruissan</option>
+                        <option value="andorra-la-vella">Andorra (Andorra la Vella)</option>
+                        <option value="falset">Falset</option>
+                        <option value="alcossebre">Alcossebre</option>
+                        <option value="vall-d-alba">Vall d'Alba</option>
+                        <option value="pucol">Puçol</option>
+                        <option value="villajoyosa">Villajoyosa</option>
+                        <option value="alcaraz">Alcaraz</option>
+                        <option value="cartagena">Cartagena</option>
+                        <option value="vera">Vera</option>
+                        <option value="almunecar">Almuñécar</option>
+                        <option value="jaen">Jaén</option>
+                        <option value="palma-del-rio">Palma del Río</option>
+                        <option value="cortegana">Cortegana</option>
+                        <option value="dos-hermanas">Dos Hermanas</option>
+                        <option value="el-puerto-de-santa-maria">El Puerto de Santa María</option>
+                        <option value="velez-malaga">Vélez-Málaga</option>
+                        <option value="la-calahorra">La Calahorra</option>
+                        <option value="granada">Granada</option>
+                    </select>
+                </p>
+                <!--Voy a usar un fieldset para agrupar los radios-->
+                <fieldset data-respuesta="contrarreloj-individual">
+                    <legend>¿Cuál es el tipo de la etapa?</legend>
+                    
+                    <p>
+                        <input type="radio" id="llana" name="tipo-etapa" value="llana" required>
+                        <label for="llana">Llana</label>
+                    </p>
+                    
+                    <p>
+                        <input type="radio" id="media-montana" name="tipo-etapa" value="media-montana" required>
+                        <label for="media-montana">Media montaña</label>
+                    </p>
+
+                    <p>
+                        <input type="radio" id="montana" name="tipo-etapa" value="montana" required>
+                        <label for="montana">Montaña</label>
+                    </p>
+                    
+                    <p>
+                        <input type="radio" id="contrarreloj-individual" name="tipo-etapa" value="contrarreloj-individual" required>
+                        <label for="contrarreloj-individual">Contrarreloj individual</label>
+                    </p>
+
+                    <p>
+                        <input type="radio" id="contrarreloj-por-equipos" name="tipo-etapa" value="contrarreloj-por-equipos" required>
+                        <label for="contrarreloj-por-equipos">Contrarreloj por equipos</label>
+                    </p>
+                </fieldset>
+                <!--Aquí termina la zona de radios y vuelve al fieldset principal-->
+                <p>
+                    <label for="dificultad-etapa">¿Qué dificultad tiene la etapa?</label>
+                    <small>Fácil</small>
+                    <input type="range" id="dificultad-etapa" name="dificultad-etapa" min="1" max="10">
+                    <small>Difícil</small>
+                </p>
+                
+                <p>
+                    <label for="distancia-etapa">¿Cuál es la longitud de la etapa en km?</label>
+                    <input type="number" id="distancia-etapa" name="distancia-etapa" min="0" step="0.1" data-respuesta="9.4" required>
+                </p>
+
+                <p>
+                    <label for="desnivel-etapa">¿Cuál es el desnivel de la etapa en metros?</label>
+                    <input type="number" id="desnivel-etapa" name="desnivel-etapa" data-respuesta="59" required>
+                </p>
+
+                <p>
+                    <label for="descripcion-etapa">
+                        Escribe una breve descripción del recorrido de la primera etapa Mónaco-Mónaco (puntos emblemáticos del trazado urbano, curvas técnicas o zonas clave):
+                    </label>
+
+                    <textarea id="descripcion-etapa" name="descripcion-etapa" rows="4" cols="50" required></textarea>
+                </p>
+
+                <p>
+                    <label for="nombre-participante">Introduzca su nombre:</label>
+                    <input type="text" id="nombre-participante" name="nombre-participante" required>
+                </p>
+
+                <p>
+        <button type="submit">Enviar respuestas</button>
+                </p>
+            </fieldset>
+            
+            
+        </form>
+    </main>
+
+    <footer>
+        <p>Jaime González Díaz</p>
+        <address>
+            <a href="mailto:UO306054@uniovi.es">UO306054@uniovi.es</a>
+        </address>
+    </footer>
+</body>
+</html>

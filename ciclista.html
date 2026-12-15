@@ -1,0 +1,173 @@
+<!DOCTYPE HTML>
+
+<html lang="es">
+<head>
+    <!-- Datos que describen el documento -->
+    <meta charset="UTF-8" />
+    <title>LaVuelta2026:Ciclista</title>
+
+    <meta name="author" content="Jaime González Díaz" />
+    <meta name="description" content="Documento ciclista del proyecto LaVuelta2026" />
+
+    <meta name ="viewport" content ="width=device-width, initial-scale=1.0" />
+    <script src="js/menu.js" defer></script>
+    <script src="js/buscador.js" defer></script>
+    <!--Enlace a las hojas de estilo-->
+    <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
+    <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
+    <link rel="icon" href="multimedia/FaviconProyecto.ico"/>
+</head>
+
+<body>
+   <!-- contenido de ciclista.html  -->
+    <header>
+        <h1>
+            <a href="index.html">LaVuelta2026</a>
+        </h1>
+        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
+        <nav>
+            <a href="index.html" title="Página inicial de La Vuelta 2026">Inicio</a> 
+            <a href="ciclista.html" aria-current="page" title ="Página del ciclista asignado de La Vuelta 2026">Ciclista</a> 
+            <a href="equipo.html" title="Página del equipo del ciclista asignado de La Vuelta 2026">Equipo</a>
+            <a href="etapa.html" title="Página de la etapa asignada de La Vuelta 2026">Etapa</a>
+            <a href="meteorologia.html" title="Página de información meteorológica de La Vuelta 2026">Meteorología</a> 
+            <a href="clasificaciones.php" title="Página de las clasificaciones de La Vuelta 2026">Clasificaciones</a> 
+            <a href="juegos.html" title ="Página de los juegos de La Vuelta 2026">Juegos</a> 
+            <a href="ayuda.html" title ="Página de ayuda de La Vuelta 2026">Ayuda</a>   
+        </nav>
+    </header>
+    
+    <!-- Herramientas -->
+    <div>
+        <search aria-label="Buscador">
+            <label for="busqueda"><img src="multimedia/buscador.png" alt="icono lupa" width="16" height="16" /></label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
+        </search>
+        <a href="php/admin.php" title="Zona de administración de La Vuelta 2026"><img src="multimedia/admin.png" alt="icono admin" width="16" height="16" /> Admin</a>
+    </div>
+    <nav aria-label="migas">
+        <ol>
+            <li>
+                <a href="index.html">Inicio</a>
+            </li>
+            <li>
+                &gt;&gt;
+            </li>
+            <li>
+                Ciclista
+            </li>
+        </ol>
+    </nav>
+    <main>
+        <h2>
+            Mathijs Paasschens
+        </h2>
+
+        <section title="Datos">
+            <h3>Datos personales</h3>  
+            <ul>
+                <li>Nombre Completo: Mathijs Paasschens</li>
+                <li>Fecha de nacimiento: 18/03/1996</li>
+                <li>País de nacimiento: Países Bajos</li>
+                <li>Equipo: BAHRAIN VICTORIOUS/TBV</li>
+                <li>Dorsal nº77</li>
+            </ul>
+
+            <picture>
+                <source media="(max-width: 768px)"
+                        srcset="multimedia/FotoCiclistaMovil.png" >
+
+                <source media="(max-width: 1024px)"
+                        srcset="multimedia/FotoCiclistaTablet.png">
+
+                <img src="multimedia/FotoCiclista.png" 
+                    width="300" height="455" 
+                    alt="Foto oficial de Mathijs Paasschens con el equipo BAHRAIN VICTORIOUS para La Vuelta 2026"/>
+            </picture>
+        
+        </section>
+
+        <section>
+            <h3>Datos Equipos</h3>
+
+            <ol>
+                <li>Lotto Dstny</li>
+                <li>Bingoal Pauwels Sauces WB</li>
+                <li>Bingoal - Wallonie Bruxelles</li>
+                <li>Wallonie-Bruxelles</li>
+            </ol>
+        </section>
+
+        <section>
+            <h3>Temporada 2025</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nombre del Dato</th>
+                        <th>Resultado</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <th>Carreras participadas</th>
+                        <td>19</td>
+                    </tr>
+
+                    <tr>
+                        <th>Victorias de etapa</th>
+                        <td>0</td>
+                    </tr>
+
+                    <tr>
+                        <th>Victorias de clasificación general</th>
+                        <td>0</td>
+                    </tr>
+
+                    <tr>
+                        <th>Podios conseguidos</th>
+                        <td>0</td>
+                    </tr>
+
+                    <tr>
+                        <th>Maillots especiales conseguidos</th>
+                        <td>0</td>
+                    </tr>
+
+                    <tr>
+                        <th>Sprint intermedio</th>
+                        <td>0</td>
+                    </tr>
+                </tbody>        
+            </table>
+        
+            
+        </section>
+
+
+        <section>
+            <h3>Multimedia</h3>
+            <p>Equipo <a href="https://www.lavuelta.es/es/equipo/TBV/bahrain-victorious">BAHRAIN VICTORIOUS/TBV</a>
+                en la vuelta ciclista a España en 2026</p>
+        
+            <video controls poster="multimedia/CiclistasEquipo.png">
+                <source src="multimedia/EntradaCiclistas.mp4" type="video/mp4">
+
+                <source src="multimedia/EntradaCiclistas.webm" type="video/webm">
+
+            </video>
+
+            <audio controls>
+                <source src="multimedia/audio1.mpeg" type="audio/mpeg">
+                <source src="multimedia/audio1.wav" type="audio/wav">
+            </audio>
+        </section>
+    </main>
+    <footer>
+        <p>Jaime González Díaz</p>
+        <address>
+            <a href="mailto:UO306054@uniovi.es">UO306054@uniovi.es</a>
+        </address>
+    </footer>
+</body>
+</html>

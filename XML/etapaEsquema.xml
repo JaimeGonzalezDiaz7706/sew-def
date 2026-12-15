@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<etapas xmlns="http://www.uniovi.es"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.uniovi.es etapa.xsd">
+    <etapa>
+        <nombre>
+            Mónaco a Mónaco
+        </nombre>
+
+        <numero>
+            1
+        </numero>
+
+        <longitud unidades="km">
+            9.4
+        </longitud>
+
+        <fecha>
+            2026-08-22
+        </fecha>
+
+        <ganador>
+            Tadej Pogačar
+        </ganador>
+
+        <tiempo>
+            PT10M57S
+        </tiempo>
+
+        <velocidadMedia unidades="kmh">
+            51.5
+        </velocidadMedia>
+
+        <desnivel unidades="m">
+            59
+        </desnivel>
+        
+        <ciudadInicial>
+            Mónaco
+        </ciudadInicial>
+
+        <ciudadFinal>
+            Mónaco
+        </ciudadFinal>
+
+        <tipoEtapa>
+            Contrarreloj individual
+        </tipoEtapa>
+
+        <referencias>
+            <referencia>https://www.lavuelta.es/es/etapa-1</referencia>
+            <referencia>https://es.wikipedia.org/wiki/Vuelta_a_Espa%C3%B1a_2026</referencia>
+            <referencia>https://www.esciclismo.com/actualidad/carretera/92640.html</referencia>
+        </referencias>
+
+        <fotos>
+            multimedia/foto1.jpg,
+            multimedia/foto2.jpg,
+            multimedia/foto3.jpg
+        </fotos>
+
+        <videos>
+            multimedia/video1.mp4,
+            multimedia/video2.mp4
+        </videos>
+
+        <sonidos>
+            multimedia/sonido1.mp3
+        </sonidos>
+
+               
+        <lugarSalida gradosLatitud="43.739711" gradosLongitud="7.427342" metrosAltitud="42.59">
+            Mónaco - Place du Casino
+        </lugarSalida>
+ 
+        <lugarMeta gradosLatitud="43.735314" gradosLongitud="7.421236" metrosAltitud="5.61">
+            Mónaco - Rocher Palais
+        </lugarMeta>
+ 
+        <hitos>
+            <puntoIntermedio gradosLatitud="43.7345" gradosLongitud="7.4222" metrosAltitud="2" distanciakm="5.6">
+                Punto intermedio - Route de la Piscine (Stade Nautique Rainier III)
+            </puntoIntermedio>
+        </hitos>
+ 
+        <puntosAnonimos>
+            <puntoAnonimo gradosLatitud="43.739711" gradosLongitud="7.427342" metrosAltitud="42.59" distanciakm="0.00">
+                Punto 1 - km 0.00
+            </puntoAnonimo>
+            <puntoAnonimo gradosLatitud="43.742872" gradosLongitud="7.428155" metrosAltitud="53.42" distanciakm="0.49">
+                Punto 2 - km 0.49
+            </puntoAnonimo>
+            <puntoAnonimo gradosLatitud="43.746681" gradosLongitud="7.430956" metrosAltitud="53.15" distanciakm="0.97">
+                Punto 3 - km 0.97
+            </puntoAnonimo>
+            <puntoAnonimo gradosLatitud="43.745743" gradosLongitud="7.429817" metrosAltitud="55.03" distanciakm="1.46">
+                Punto 4 - km 1.46
+            </puntoAnonimo>
+            <puntoAnonimo gradosLatitud="43.741857" gradosLongitud="7.427245" metrosAltitud="55.53" distanciakm="1.95">
+                Punto 5 - km 1.95
+            </puntoAnonimo>
+            <puntoAnonimo gradosLatitud="43.740232" gradosLongitud="7.429587" metrosAltitud="20.57" distanciakm="2.44">
+                Punto 6 - km 2.44
+            </puntoAnonimo>
+            <puntoAnonimo gradosLatitud="43.743961" gradosLongitud="7.431052" metrosAltitud="6.65" distanciakm="2.92">
+                Punto 7 - km 2.92
+            </puntoAnonimo>
+            <puntoAnonimo gradosLatitud="43.747513" gradosLongitud="7.434441" metrosAltitud="9.34" distanciakm="3.41">
+                Punto 8 - km 3.41
+            </puntoAnonimo>
+            <puntoAnonimo gradosLatitud="43.744308" gradosLongitud="7.431434" metrosAltitud="6.51" distanciakm="3.90">
+                Punto 9 - km 3.90
+            </puntoAnonimo>
+            <puntoAnonimo gradosLatitud="43.740022" gradosLongitud="7.430276" metrosAltitud="14.92" distanciakm="4.39">
+                Punto 10 - km 4.39
+            </puntoAnonimo>
+            <puntoAnonimo gradosLatitud="43.737366" gradosLongitud="7.426095" metrosAltitud="8.71" distanciakm="4.88">
+                Punto 11 - km 4.88
+            </puntoAnonimo>
+            <puntoAnonimo gradosLatitud="43.735301" gradosLongitud="7.421949" metrosAltitud="3.53" distanciakm="5.36">
+                Punto 12 - km 5.36
+            </puntoAnonimo>
+            <puntoAnonimo gradosLatitud="43.732392" gradosLongitud="7.424456" metrosAltitud="17.86" distanciakm="5.85">
+                Punto 13 - km 5.85
+            </puntoAnonimo>
+            <puntoAnonimo gradosLatitud="43.731163" gradosLongitud="7.418718" metrosAltitud="18.42" distanciakm="6.34">
+                Punto 14 - km 6.34
+            </puntoAnonimo>
+            <puntoAnonimo gradosLatitud="43.728688" gradosLongitud="7.419221" metrosAltitud="2.11" distanciakm="6.83">
+                Punto 15 - km 6.83
+            </puntoAnonimo>
+            <puntoAnonimo gradosLatitud="43.726652" gradosLongitud="7.420721" metrosAltitud="6.67" distanciakm="7.31">
+                Punto 16 - km 7.31
+            </puntoAnonimo>
+            <puntoAnonimo gradosLatitud="43.726448" gradosLongitud="7.415904" metrosAltitud="7.80" distanciakm="7.80">
+                Punto 17 - km 7.80
+            </puntoAnonimo>
+            <puntoAnonimo gradosLatitud="43.729340" gradosLongitud="7.416119" metrosAltitud="7.63" distanciakm="8.29">
+                Punto 18 - km 8.29
+            </puntoAnonimo>
+            <puntoAnonimo gradosLatitud="43.731808" gradosLongitud="7.420762" metrosAltitud="38.42" distanciakm="8.78">
+                Punto 19 - km 8.78
+            </puntoAnonimo>
+            <puntoAnonimo gradosLatitud="43.735314" gradosLongitud="7.421236" metrosAltitud="5.61" distanciakm="9.26">
+                Punto 20 - km 9.26
+            </puntoAnonimo>
+        </puntosAnonimos>
+
+        <tresPrimerosEtapa>
+            <clasificado posicion="1">Tadej Pogačar (UAE Team Emirates XRG) - 00:10:57</clasificado>
+            <clasificado posicion="2">Ethan Hayter (Soudal Quick-Step) - m.t.</clasificado>
+            <clasificado posicion="3">Joshua Tarling (Netcompany INEOS) - +00:04</clasificado>
+        </tresPrimerosEtapa>
+
+        <tresPrimerosGeneral>
+            <clasificado posicion="1">Tadej Pogačar (UAE Team Emirates XRG) - 00:10:57</clasificado>
+            <clasificado posicion="2">Ethan Hayter (Soudal Quick-Step) - m.t.</clasificado>
+            <clasificado posicion="3">Joshua Tarling (Netcompany INEOS) - +00:04</clasificado>
+        </tresPrimerosGeneral>
+
+        <tresPrimerosEquipos>
+            <equipo posicion="1"> 
+                <nombreEquipo>UAE Team Emirates-XRG</nombreEquipo> 
+                <tiempoEquipo>PT33M19S</tiempoEquipo> 
+                <diferenciaEquipo>PT0S</diferenciaEquipo> 
+            </equipo> 
+            
+            <equipo posicion="2"> 
+                <nombreEquipo>Team Visma | Lease a Bike</nombreEquipo> 
+                <tiempoEquipo>PT33M22S</tiempoEquipo>
+                <diferenciaEquipo>PT3S</diferenciaEquipo> 
+            </equipo> 
+            
+            <equipo posicion="3"> 
+                <nombreEquipo>Decathlon CMA CGM Team</nombreEquipo> 
+                <tiempoEquipo>PT33M26S</tiempoEquipo> 
+                <diferenciaEquipo>PT7S</diferenciaEquipo> 
+            </equipo>
+        </tresPrimerosEquipos>
+    </etapa>
+
+
+</etapas>
