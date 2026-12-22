@@ -32,7 +32,7 @@ class Buscador {
                 escapado += caracter;
             }
             const busqueda = new RegExp(escapado, "i");
-            const resaltado = new RegExp(escapado, "gi");
+            const separador = new RegExp("(" + escapado + ")", "i");
 
             const recorrido = document.createTreeWalker(
                 document.querySelector("body"), NodeFilter.SHOW_TEXT);
@@ -45,9 +45,19 @@ class Buscador {
                 nodo = recorrido.nextNode();
             }
 
-            resultados.forEach(n => {
-                const nuevoTexto = n.textContent.replaceAll(resaltado, "<mark>$&</mark>");
-                n.parentElement.innerHTML = nuevoTexto;
+            resultados.forEach(nodo => {
+                // Las posiciones impares contienen las coincidencias.
+                const partes = nodo.textContent.split(separador);
+                for (let i = 0; i < partes.length; i++) {
+                    if (i % 2 === 0) {
+                        nodo.before(partes[i]);
+                    } else {
+                        const marca = document.createElement("mark");
+                        marca.textContent = partes[i];
+                        nodo.before(marca);
+                    }
+                }
+                nodo.remove();
             });
 
             const primeraCoincidencia = document.querySelector("mark");
