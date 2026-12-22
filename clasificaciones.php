@@ -17,10 +17,10 @@ $contenidoMain = $controlador->obtenerContenidoMain();
 
     <meta name ="viewport" content ="width=device-width, initial-scale=1.0" />
     <script src="js/menu.js" defer></script>
-    <script src="js/buscador.js" defer></script>
+    <script src="js/buscador.js?v=<?= filemtime(__DIR__ . '/js/buscador.js') ?>" defer></script>
     <!--Enlace a las hojas de estilo-->
-    <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
-    <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
+    <link rel="stylesheet" type="text/css" href="estilo/estilo.css?v=<?= filemtime(__DIR__ . '/estilo/estilo.css') ?>" />
+    <link rel="stylesheet" type="text/css" href="estilo/layout.css?v=<?= filemtime(__DIR__ . '/estilo/layout.css') ?>" />
     <link rel="icon" href="multimedia/FaviconProyecto.ico"/>
 </head>
 

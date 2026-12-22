@@ -103,7 +103,10 @@ class Equipo {
     }
 
     mostrarAlineacion() {
-        const ordenados = [...this.alineacion].sort((a, b) => a.getDorsal() - b.getDorsal());
+        const ordenados = this.alineacion.slice();
+        ordenados.sort(function (primero, segundo) {
+            return primero.getDorsal() - segundo.getDorsal();
+        });
         let html = "";
         ordenados.forEach(c => {
             html += `<article>

@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE etapas SYSTEM "etapa.dtd">
+<etapas>
+    <etapa>
+        <nombre>
+            Mónaco a Mónaco
+        </nombre>
+
+        <numero>
+            1
+        </numero>
+
+        <longitud unidades="km">
+            9.4
+        </longitud>
+
+        <fecha>
+            22/08/2026
+        </fecha>
+
+        <ganador>
+            Tadej Pogačar
+        </ganador>
+
+        <tiempo>
+            00:10:57
+        </tiempo>
+
+        <velocidadMedia unidades="kmh">
+            51.5
+        </velocidadMedia>
+
+        <desnivel unidades="m">
+            59
+        </desnivel>
+        
+        <ciudadInicial>
+            Mónaco
+        </ciudadInicial>
+
+        <ciudadFinal>
+            Mónaco
+        </ciudadFinal>
+
+        <tipoEtapa>
+            Contrarreloj individual
+        </tipoEtapa>
+
+        <referencias>
+            <referencia>https://www.lavuelta.es/es/etapa-1</referencia>
+            <referencia>https://es.wikipedia.org/wiki/M%C3%B3naco</referencia>
+            <referencia>https://www.palais.mc/</referencia>
+            <referencia>https://commons.wikimedia.org/wiki/File:Monaco_Hercule_Harbour_Panorama.jpg</referencia>
+        </referencias>
+
+        <fotos>
+            multimedia/foto1.jpg
+        </fotos>
+
+        <videos>
+            multimedia/video1.mp4
+        </videos>
+
+        <sonidos>
+            multimedia/sonido1.mp3
+        </sonidos>
+
+        <lugarSalida gradosLatitud="43.7396" gradosLongitud="7.4275" metrosAltitud="40">
+            Mónaco - Place du Casino
+        </lugarSalida>
+
+        <lugarMeta gradosLatitud="43.7325" gradosLongitud="7.4197" metrosAltitud="5">
+            Mónaco - Rocher Palais
+        </lugarMeta>
+
+        <hitos>
+            <puntoIntermedio gradosLatitud="43.7377" gradosLongitud="7.4322" metrosAltitud="10" distanciakm="5.6">
+                Punto intermedio -  Route de la Piscine
+            </puntoIntermedio>
+
+        </hitos>
+
+        <puntosAnonimos>
+            <puntoAnonimo gradosLatitud="43.7408" gradosLongitud="7.4285" metrosAltitud="40">
+                Curva de Mirabeau
+            </puntoAnonimo>
+            <puntoAnonimo gradosLatitud="43.7397" gradosLongitud="7.4278" metrosAltitud="35">
+                Horquilla de Fairway (Loews)
+            </puntoAnonimo>
+            <puntoAnonimo gradosLatitud="43.7383" gradosLongitud="7.4248" metrosAltitud="10">
+                Túnel de Mónaco
+            </puntoAnonimo>
+            <puntoAnonimo gradosLatitud="43.7371" gradosLongitud="7.4225" metrosAltitud="5">
+                Chicana de la Piscina
+            </puntoAnonimo>
+            <puntoAnonimo gradosLatitud="43.7363" gradosLongitud="7.4239" metrosAltitud="8">
+                Boulevard Albert 1er
+            </puntoAnonimo>
+            <puntoAnonimo gradosLatitud="43.7415" gradosLongitud="7.4290" metrosAltitud="50">
+                Avenue d'Ostende
+            </puntoAnonimo>
+        </puntosAnonimos>
+
+        <tresPrimerosEtapa>
+            <clasificado posicion="1">Tadej Pogačar (UAE Team Emirates XRG) - 00:10:57</clasificado>
+            <clasificado posicion="2">Ethan Hayter (Soudal Quick-Step) - m.t.</clasificado>
+            <clasificado posicion="3">Joshua Tarling (Netcompany INEOS) - +00:04</clasificado>
+        </tresPrimerosEtapa>
+
+        <tresPrimerosGeneral>
+            <clasificado posicion="1">Tadej Pogačar (UAE Team Emirates XRG) - 00:10:57</clasificado>
+            <clasificado posicion="2">Ethan Hayter (Soudal Quick-Step) - m.t.</clasificado>
+            <clasificado posicion="3">Joshua Tarling (Netcompany INEOS) - +00:04</clasificado>
+        </tresPrimerosGeneral>
+
+        <tresPrimerosEquipos>
+            <equipo posicion="1"> 
+                <nombreEquipo>UAE Team Emirates-XRG</nombreEquipo> 
+                <tiempoEquipo>00:33:19</tiempoEquipo> 
+                <diferenciaEquipo>00:00:00</diferenciaEquipo> 
+            </equipo> 
+            
+            <equipo posicion="2"> 
+                <nombreEquipo>Team Visma | Lease a Bike</nombreEquipo> 
+                <tiempoEquipo>00:33:22</tiempoEquipo>
+                <diferenciaEquipo>+00:00:03</diferenciaEquipo> 
+            </equipo> 
+            
+            <equipo posicion="3"> 
+                <nombreEquipo>Decathlon CMA CGM Team</nombreEquipo> 
+                <tiempoEquipo>00:33:26</tiempoEquipo> 
+                <diferenciaEquipo>+00:00:07</diferenciaEquipo> 
+            </equipo>
+        </tresPrimerosEquipos>
+    </etapa>
+
+
+</etapas>

@@ -11,8 +11,24 @@ class Formulario {
         this.dureza = "";
         this.descripcion = "";
         this.usuario = "";
+        const hitos = document.querySelectorAll('input[name="hitos"]');
+        hitos[0].required = true;
+        hitos.forEach(hito => {
+            hito.addEventListener("change", this.seleccionarHito.bind(this));
+        });
         document.querySelector('button[type="submit"]')
                 .addEventListener("click", this.analizar.bind(this));
+    }
+
+    seleccionarHito(event) {
+        const hitos = document.querySelectorAll('input[name="hitos"]');
+        hitos.forEach(hito => {
+            if (hito !== event.target) {
+                hito.checked = false;
+            }
+        });
+        // Solo se exige marcar una casilla si no hay ninguna seleccionada.
+        hitos[0].required = !event.target.checked;
     }
 
     analizar(event) {
@@ -55,8 +71,13 @@ class Formulario {
 
         // Radios: la respuesta correcta está en el fieldset que agrupa los radios
         const tipo = form.querySelector('input[name="tipo-etapa"]:checked');
-        const grupoTipo = form.querySelector("fieldset[data-respuesta]");
-        if (tipo !== null && tipo.value === grupoTipo.dataset.respuesta) {
+        const grupoTipo = tipo.closest("fieldset");
+        if (tipo.value === grupoTipo.dataset.respuesta) {
+            this.puntuacion++;
+        }
+
+        const hito = form.querySelector('input[name="hitos"]:checked');
+        if (hito.value === hito.closest("fieldset").dataset.respuesta) {
             this.puntuacion++;
         }
 
@@ -75,7 +96,7 @@ class Formulario {
         }
         const parrafo = document.createElement("p");
         parrafo.id = "calificacion";
-        parrafo.textContent = `${this.usuario} has obtenido ${this.puntuacion} puntos, ` +
+        parrafo.textContent = `${this.usuario} has obtenido ${this.puntuacion} puntos de 8, ` +
             `la dureza que has asignado a la etapa es ${this.dureza} y tu descripción ${this.descripcion}`;
         form.insertAdjacentElement("afterend", parrafo);
     }

@@ -9,38 +9,51 @@ class Buscador {
         const entrada = document.querySelector("search input");
         entrada.addEventListener("keypress", (event) => {
             if (event.key === "Enter") {
-                this.buscar();
+                this.buscar(event);
             }
         });
     }
 
-    buscar() {
+    buscar(event) {
+        event.preventDefault(); // Evita que la lupa devuelva el foco al buscador.
         this.limpiar_busqueda();
 
         const resultados = [];
         const texto = document.querySelector("search input").value.trim();
 
         if (texto !== "") {
-            // Se escapan los caracteres especiales para que "(" o "." no rompan la RegExp
-            const escapado = texto.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-            const regexp = new RegExp(escapado, "gi");
+            // Buscamos literalmente los signos que tienen significado en una expresión regular.
+            const especiales = ".*+?^${}()|[]\\";
+            let escapado = "";
+            for (const caracter of texto) {
+                if (especiales.includes(caracter)) {
+                    escapado += "\\";
+                }
+                escapado += caracter;
+            }
+            const busqueda = new RegExp(escapado, "i");
+            const resaltado = new RegExp(escapado, "gi");
 
             const recorrido = document.createTreeWalker(
                 document.querySelector("body"), NodeFilter.SHOW_TEXT);
 
             let nodo = recorrido.nextNode();
             while (nodo) {
-                regexp.lastIndex = 0; // con la bandera 'g', test() conserva estado
-                if (regexp.test(nodo.textContent)) {
+                if (busqueda.test(nodo.textContent)) {
                     resultados.push(nodo);
                 }
                 nodo = recorrido.nextNode();
             }
 
             resultados.forEach(n => {
-                const nuevoTexto = n.textContent.replaceAll(regexp, "<mark>$&</mark>");
+                const nuevoTexto = n.textContent.replaceAll(resaltado, "<mark>$&</mark>");
                 n.parentElement.innerHTML = nuevoTexto;
             });
+
+            const primeraCoincidencia = document.querySelector("mark");
+            if (primeraCoincidencia !== null) {
+                primeraCoincidencia.scrollIntoView({ block: "center" });
+            }
         }
     }
 

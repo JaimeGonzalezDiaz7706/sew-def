@@ -1,0 +1,75 @@
+<!ELEMENT etapas (etapa+)>
+<!ELEMENT etapa (nombre, numero, longitud, fecha, ganador, 
+                tiempo, velocidadMedia, desnivel, ciudadInicial,
+                ciudadFinal, tipoEtapa, referencias, fotos, videos,
+                sonidos, lugarSalida, lugarMeta, hitos, puntosAnonimos,
+                tresPrimerosEtapa, tresPrimerosGeneral, tresPrimerosEquipos)>
+
+<!ELEMENT nombre (#PCDATA)>
+
+<!ELEMENT numero (#PCDATA)>
+
+<!ELEMENT longitud (#PCDATA)>
+<!ATTLIST longitud unidades CDATA #REQUIRED>
+<!ELEMENT fecha (#PCDATA)>
+
+<!ELEMENT ganador (#PCDATA)>
+
+<!ELEMENT tiempo (#PCDATA)>
+
+<!ELEMENT velocidadMedia (#PCDATA)>
+<!ATTLIST velocidadMedia unidades CDATA #REQUIRED>
+
+<!ELEMENT desnivel (#PCDATA)>
+<!ATTLIST desnivel unidades CDATA #REQUIRED>
+
+<!ELEMENT ciudadInicial (#PCDATA)>
+
+<!ELEMENT ciudadFinal (#PCDATA)>
+
+<!ELEMENT tipoEtapa (#PCDATA)>
+
+<!ELEMENT referencias (referencia+)>
+<!ELEMENT referencia (#PCDATA)>
+
+<!ELEMENT fotos (#PCDATA)>
+
+<!ELEMENT videos (#PCDATA)>
+
+<!ELEMENT sonidos (#PCDATA)>
+
+<!ELEMENT lugarSalida (#PCDATA)>
+<!ATTLIST lugarSalida gradosLongitud CDATA #REQUIRED>
+<!ATTLIST lugarSalida gradosLatitud CDATA #REQUIRED>
+<!ATTLIST lugarSalida metrosAltitud CDATA #REQUIRED>
+
+<!ELEMENT lugarMeta (#PCDATA)>
+<!ATTLIST lugarMeta gradosLongitud CDATA #REQUIRED>
+<!ATTLIST lugarMeta gradosLatitud CDATA #REQUIRED>
+<!ATTLIST lugarMeta metrosAltitud CDATA #REQUIRED>
+
+<!ELEMENT hitos (puntoIntermedio+)>
+<!ELEMENT puntoIntermedio (#PCDATA)>
+<!ATTLIST puntoIntermedio gradosLongitud CDATA #REQUIRED>
+<!ATTLIST puntoIntermedio gradosLatitud CDATA #REQUIRED>
+<!ATTLIST puntoIntermedio metrosAltitud CDATA #REQUIRED>
+<!ATTLIST puntoIntermedio distanciakm CDATA #REQUIRED>
+
+<!ELEMENT puntosAnonimos (puntoAnonimo+)>
+<!ELEMENT puntoAnonimo (#PCDATA)>
+<!ATTLIST puntoAnonimo gradosLatitud CDATA #REQUIRED>
+<!ATTLIST puntoAnonimo gradosLongitud CDATA #REQUIRED>
+<!ATTLIST puntoAnonimo metrosAltitud CDATA #REQUIRED>
+
+<!ELEMENT tresPrimerosEtapa (clasificado, clasificado, clasificado)>
+<!ELEMENT tresPrimerosGeneral (clasificado, clasificado, clasificado)>
+<!ELEMENT clasificado (#PCDATA)>
+<!ATTLIST clasificado posicion CDATA #REQUIRED>
+
+
+<!ELEMENT tresPrimerosEquipos (equipo, equipo, equipo)>
+<!ELEMENT equipo (nombreEquipo, tiempoEquipo, diferenciaEquipo)>
+<!ATTLIST equipo posicion CDATA #REQUIRED>
+<!ELEMENT nombreEquipo (#PCDATA)>
+<!ELEMENT tiempoEquipo (#PCDATA)>
+<!ELEMENT diferenciaEquipo (#PCDATA)>

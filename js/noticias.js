@@ -12,16 +12,13 @@ class Noticias {
     }
 
     buscar() {
-        const parametros = new URLSearchParams({
-            api_token: this.apiKey,
-            search: this.busqueda,
-            language: "es,en",
-            limit: 3
-        });
-        return fetch(this.url + "?" + parametros.toString())
+        const url = this.url + "?api_token=" + encodeURIComponent(this.apiKey)
+            + "&search=" + encodeURIComponent(this.busqueda)
+            + "&language=es,en&limit=3";
+        return fetch(url)
             .then(respuesta => {
                 if (!respuesta.ok) {
-                    throw new Error("Error " + respuesta.status + " al consultar TheNewsApi");
+                    throw new Error(String(respuesta.status));
                 }
                 return respuesta.json();
             });
@@ -50,10 +47,14 @@ class Noticias {
         $("main").append(seccion);
     }
 
-    mostrarError() {
+    mostrarError(error) {
         const seccion = $("<section></section>");
         seccion.append($("<h2></h2>").text("Noticias"));
-        seccion.append($("<p></p>").text("No se han podido cargar las noticias."));
+        let mensaje = "No se han podido cargar las noticias.";
+        if (error.message === "402") {
+            mensaje = "Se ha agotado la cuota de noticias. Inténtalo más tarde.";
+        }
+        seccion.append($("<p></p>").text(mensaje));
         $("main").append(seccion);
     }
 }
@@ -63,5 +64,5 @@ noticias.buscar()
     .then(json => noticias.procesarInformacion(json))
     .catch(error => {
         console.error(error);
-        noticias.mostrarError();
+        noticias.mostrarError(error);
     });

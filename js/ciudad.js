@@ -20,7 +20,7 @@ class Ciudad {
         // Coordenadas de la zona de salida de la etapa (lugarSalida del XML)
         this.latitudSalida = 43.739711;
         this.longitudSalida = 7.427342;
-        this.apiKey = "TU_API_KEY"; // appid obtenido en https://openweathermap.org/
+        this.apiKey = "d32b3c34236bbac353c1d721e59a772d"; 
         this.xml = null;
     }
 

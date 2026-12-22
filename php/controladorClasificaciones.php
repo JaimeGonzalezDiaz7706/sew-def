@@ -52,79 +52,50 @@ class ControladorClasificaciones
 
         $html = "<h2>$titulo</h2>\n";
 
-        $secciones = [
-            "Clasificación de la Etapa $etapa" => $this->formatearTablaCorredores($datos['etapa']),
-            "Clasificación General Individual (Tras Etapa $etapa)" => $this->formatearTablaCorredores($datos['general']),
-            "Clasificación General por Equipos (Tras Etapa $etapa)" => $this->formatearTablaEquipos($datos['equipos'])
+        $corredores = [
+            'posicion' => 'Puesto', 'dorsal' => 'Dorsal', 'ciclista' => 'Ciclista',
+            'nacionalidad' => 'País', 'equipo' => 'Equipo', 'tiempo' => 'Tiempo'
+        ];
+        $equipos = [
+            'posicion' => 'Puesto', 'codigo_uci' => 'UCI',
+            'equipo' => 'Equipo', 'tiempo' => 'Tiempo total'
         ];
 
-        foreach ($secciones as $subtitulo => $contenidoPre) {
-            $textoSeguro = htmlspecialchars($contenidoPre);
-            $html .= "<section>\n"
-                   . "    <h3>$subtitulo</h3>\n"
-                   . "    <pre>$textoSeguro</pre>\n"
-                   . "    <p><a href=\"#top\">Volver arriba</a></p>\n"
-                   . "</section>\n";
-        }
-
+        $html .= $this->crearSeccion("etapa", "Clasificación de la etapa $etapa",
+            $datos['etapa'], $corredores);
+        $html .= $this->crearSeccion("general", "Clasificación general individual (tras etapa $etapa)",
+            $datos['general'], $corredores);
+        $html .= $this->crearSeccion("equipos", "Clasificación general por equipos (tras etapa $etapa)",
+            $datos['equipos'], $equipos);
         return $html;
     }
 
-    /* Formatea en columnas alineadas (UTF-8) las clasificaciones de corredores */
-    private function formatearTablaCorredores(array $lista): string
+    private function crearSeccion(string $id, string $titulo, array $filas, array $columnas): string
     {
-        if (empty($lista)) {
-            return "No hay datos disponibles.";
+        $html = "<section><h3 id=\"$id\">$titulo</h3>\n";
+        if (empty($filas)) {
+            return $html . "<p>No hay datos disponibles.</p></section>\n";
         }
 
-        $salida  = $this->rellenarEspaciosUtf8("Pos", 5)
-                 . $this->rellenarEspaciosUtf8("Dorsal", 8)
-                 . $this->rellenarEspaciosUtf8("Ciclista", 28)
-                 . $this->rellenarEspaciosUtf8("País", 6)
-                 . $this->rellenarEspaciosUtf8("Equipo", 32)
-                 . "Tiempo\n";
-        $salida .= str_repeat("-", 88) . "\n";
-
-        foreach ($lista as $fila) {
-            $salida .= $this->rellenarEspaciosUtf8((string) $fila['posicion'], 5)
-                     . $this->rellenarEspaciosUtf8((string) $fila['dorsal'], 8)
-                     . $this->rellenarEspaciosUtf8($fila['ciclista'], 28)
-                     . $this->rellenarEspaciosUtf8($fila['nacionalidad'], 6)
-                     . $this->rellenarEspaciosUtf8($fila['equipo'], 32)
-                     . $fila['tiempo'] . "\n";
+        $html .= "<table aria-labelledby=\"$id\"><thead><tr>";
+        foreach ($columnas as $nombre) {
+            $html .= "<th scope=\"col\">$nombre</th>";
         }
+        $html .= "</tr></thead><tbody>\n";
 
-        return $salida;
-    }
-
-    /* Formatea en columnas alineadas (UTF-8) la clasificación por equipos */
-    private function formatearTablaEquipos(array $lista): string
-    {
-        if (empty($lista)) {
-            return "No hay datos disponibles.";
+        foreach ($filas as $fila) {
+            $html .= "<tr>";
+            foreach ($columnas as $campo => $nombre) {
+                $valor = htmlspecialchars((string) $fila[$campo]);
+                if ($campo === 'posicion') {
+                    $html .= "<th scope=\"row\">$valor</th>";
+                } else {
+                    $html .= "<td>$valor</td>";
+                }
+            }
+            $html .= "</tr>\n";
         }
-
-        $salida  = $this->rellenarEspaciosUtf8("Pos", 5)
-                 . $this->rellenarEspaciosUtf8("UCI", 6)
-                 . $this->rellenarEspaciosUtf8("Equipo", 35)
-                 . "Tiempo Total\n";
-        $salida .= str_repeat("-", 58) . "\n";
-
-        foreach ($lista as $fila) {
-            $salida .= $this->rellenarEspaciosUtf8((string) $fila['posicion'], 5)
-                     . $this->rellenarEspaciosUtf8($fila['codigo_uci'], 6)
-                     . $this->rellenarEspaciosUtf8($fila['equipo'], 35)
-                     . $fila['tiempo'] . "\n";
-        }
-
-        return $salida;
-    }
-
-    /* Rellena con espacios a la derecha respetando caracteres multibyte (tildes, ñ, diéresis) */
-    private function rellenarEspaciosUtf8(string $texto, int $longitud): string
-    {
-        $recortado = mb_substr($texto, 0, $longitud - 1, 'UTF-8');
-        $faltan = $longitud - mb_strlen($recortado, 'UTF-8');
-        return $recortado . str_repeat(' ', max(0, $faltan));
+        $html .= "</tbody></table>\n";
+        return $html . "<p><a href=\"#top\">Volver arriba</a></p></section>\n";
     }
 }

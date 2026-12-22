@@ -31,11 +31,24 @@ class Carrusel {
     }
 
     procesarJSONFotografias(datos) {
-        // El sufijo _z devuelve imágenes de 640 px en el borde más grande
-        this.fotografias = datos.items.slice(0, this.maximo + 1).map(item => ({
-            url: item.media.m.replace(/_m\.(jpg|jpeg|png|gif)$/i, "_z.$1"),
-            titulo: item.title.trim() !== "" ? item.title.trim() : "Fotografía de La Vuelta"
-        }));
+        this.fotografias = [];
+        for (let i = 0; i <= this.maximo && i < datos.items.length; i++) {
+            const foto = datos.items[i];
+            // Flickr usa el sufijo _z para las fotos de 640 px.
+            let url = foto.media.m;
+            const punto = url.lastIndexOf(".");
+            const nombre = url.substring(0, punto);
+            const extension = url.substring(punto);
+            const formatos = [".jpg", ".jpeg", ".png", ".gif"];
+            if (nombre.toLowerCase().endsWith("_m") && formatos.includes(extension.toLowerCase())) {
+                url = nombre.substring(0, nombre.length - 2) + "_z" + extension;
+            }
+            let titulo = foto.title.trim();
+            if (titulo === "") {
+                titulo = "Fotografía de La Vuelta";
+            }
+            this.fotografias.push({ url: url, titulo: titulo });
+        }
 
         if (this.fotografias.length === 0) {
             return;

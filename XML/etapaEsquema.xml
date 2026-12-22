@@ -50,19 +50,17 @@
 
         <referencias>
             <referencia>https://www.lavuelta.es/es/etapa-1</referencia>
-            <referencia>https://es.wikipedia.org/wiki/Vuelta_a_Espa%C3%B1a_2026</referencia>
-            <referencia>https://www.esciclismo.com/actualidad/carretera/92640.html</referencia>
+            <referencia>https://es.wikipedia.org/wiki/M%C3%B3naco</referencia>
+            <referencia>https://www.palais.mc/</referencia>
+            <referencia>https://commons.wikimedia.org/wiki/File:Monaco_Hercule_Harbour_Panorama.jpg</referencia>
         </referencias>
 
         <fotos>
-            multimedia/foto1.jpg,
-            multimedia/foto2.jpg,
-            multimedia/foto3.jpg
+            multimedia/foto1.jpg
         </fotos>
 
         <videos>
-            multimedia/video1.mp4,
-            multimedia/video2.mp4
+            multimedia/video1.mp4
         </videos>
 
         <sonidos>

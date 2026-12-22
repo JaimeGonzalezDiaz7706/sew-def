@@ -46,13 +46,39 @@ class Etapa {
         return dia + "/" + mes + "/" + anio;
     }
 
+    dosCifras(numero) {
+        if (numero < 10) {
+            return "0" + numero;
+        }
+        return String(numero);
+    }
+
     formatearDuracion(iso) {
-        const partes = /^PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+(?:\.\d+)?)S)?$/.exec(iso.trim());
-        if (partes === null) {
+        const duracion = iso.trim();
+        if (!duracion.startsWith("PT")) {
             return iso;
         }
-        const dos = n => String(Math.floor(Number(n || 0))).padStart(2, "0");
-        return dos(partes[1]) + ":" + dos(partes[2]) + ":" + dos(partes[3]);
+
+        // En PT10M57S faltan las horas, así que se muestran como 00.
+        let resto = duracion.substring(2);
+        let horas = 0;
+        let minutos = 0;
+        let segundos = 0;
+        if (/^\d+H/.test(resto)) {
+            horas = parseInt(resto, 10);
+            resto = resto.substring(resto.indexOf("H") + 1);
+        }
+        if (/^\d+M/.test(resto)) {
+            minutos = parseInt(resto, 10);
+            resto = resto.substring(resto.indexOf("M") + 1);
+        }
+        if (resto !== "") {
+            if (!/^\d+(\.\d+)?S$/.test(resto)) {
+                return iso;
+            }
+            segundos = parseInt(resto, 10);
+        }
+        return this.dosCifras(horas) + ":" + this.dosCifras(minutos) + ":" + this.dosCifras(segundos);
     }
 
     coordenadas(selector) {
@@ -126,7 +152,14 @@ class Etapa {
     }
 
     listaRutas(selector) {
-        return this.texto(selector).split(",").map(ruta => ruta.trim()).filter(ruta => ruta !== "");
+        const rutas = [];
+        for (const texto of this.texto(selector).split(",")) {
+            const ruta = texto.trim();
+            if (ruta !== "") {
+                rutas.push(ruta);
+            }
+        }
+        return rutas;
     }
 
     generarMultimedia() {
@@ -153,7 +186,7 @@ class Etapa {
         const seccion = $("<section></section>");
         seccion.append($("<h3></h3>").text("Altimetría"));
         seccion.append($("<img>").attr({
-            src: "xml/altimetria.svg",
+            src: "XML/altimetria.svg",
             alt: "Gráfico de la altimetría de la etapa"
         }));
         $("main").append(seccion);
@@ -172,7 +205,7 @@ class CargadorKML {
     salida;
 
     constructor() {
-        this.ruta_kml = "xml/etapa.kml";
+        this.ruta_kml = "XML/etapa.kml";
         this.xml = "";
         this.puntos_kml = [];
         this.salida = null;
@@ -192,21 +225,30 @@ class CargadorKML {
         }
     }
 
+    leerPunto(coordenadas) {
+        // En KML la longitud aparece antes que la latitud.
+        const valores = coordenadas.trim().split(",");
+        return {
+            lon: Number(valores[0]),
+            lat: Number(valores[1]),
+            alt: Number(valores[2])
+        };
+    }
+
     procesarArchivoKML() {
         const kml = $($.parseXML(this.xml));
 
         // La línea del recorrido (LineString) contiene todos los puntos ordenados por distancia
-        this.puntos_kml = kml.find("LineString > coordinates").text().trim().split(/\s+/)
-            .map(punto => {
-                const [lon, lat, alt] = punto.split(",").map(Number);
-                return { lat: lat, lon: lon, alt: alt };
-            });
+        const recorrido = kml.find("LineString > coordinates").text().trim();
+        this.puntos_kml = [];
+        for (const punto of recorrido.split(/\s+/)) {
+            this.puntos_kml.push(this.leerPunto(punto));
+        }
 
         const placemarkSalida = kml.find("Placemark").filter(function () {
             return $(this).find("name").first().text().startsWith("Salida");
         }).first();
-        const [lon, lat, alt] = placemarkSalida.find("coordinates").text().trim().split(",").map(Number);
-        this.salida = { lat: lat, lon: lon, alt: alt };
+        this.salida = this.leerPunto(placemarkSalida.find("coordinates").text());
     }
 
     insertarCapaKML() {
